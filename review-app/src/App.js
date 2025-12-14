@@ -241,5 +241,171 @@ const styles = {
     margin: '0 0 20px 0',
     fontSize: '24px',
     color: '#2c3e50'
-  },}
+  },
+ h3: {
+    margin: '0 0 10px 0',
+    fontSize: '20px',
+    color: '#2c3e50'
+  },
+   subtitle: {
+    margin: 0,
+    fontSize: '16px',
+    opacity: 0.9
+  },
+  actions: {
+    textAlign: 'center',
+    marginBottom: '20px'
+  },
+  btnPrimary: {
+    padding: '12px 24px',
+    fontSize: '16px',
+    backgroundColor: '#2d4c60ff',
+    color: 'white',
+    border: 'none',
+    borderRadius: '4px',
+    cursor: 'pointer',
+    fontWeight: 'bold'
+  },
+   formContainer: {
+    backgroundColor: 'white',
+    padding: '30px',
+    borderRadius: '8px',
+    boxShadow: '0 2px 4px rgba(0,0,0,0.1)'
+  },
+  formGroup: {
+    marginBottom: '20px'
+  },
+  label: {
+    display: 'block',
+    marginBottom: '8px',
+    fontWeight: 'bold',
+    color: '#333'
+  },
+  input: {
+    width: '100%',
+    padding: '10px',
+    fontSize: '14px',
+    border: '1px solid #ddd',
+    borderRadius: '4px',
+    boxSizing: 'border-box'
+  },
+  textarea: {
+    width: '100%',
+    padding: '10px',
+    fontSize: '14px',
+    border: '1px solid #ddd',
+    borderRadius: '4px',
+    boxSizing: 'border-box',
+    resize: 'vertical',
+    fontFamily: 'Arial, sans-serif'
+  },
+  range: {
+    width: '100%',
+    cursor: 'pointer'
+  },
+  ratingSection: {
+    backgroundColor: '#f9f9f9',
+    padding: '20px',
+    borderRadius: '4px',
+    marginBottom: '20px'
+  },
+  btnSubmit: {
+    width: '100%',
+    padding: '14px',
+    fontSize: '16px',
+    backgroundColor: '#13415fff',
+    color: 'white',
+    border: 'none',
+    borderRadius: '4px',
+    cursor: 'pointer',
+    fontWeight: 'bold'
+  },
+  reviewsContainer: {
+    marginTop: '20px'
+  },
+  noReviews: {
+    textAlign: 'center',
+    padding: '40px',
+    color: '#999',
+    fontSize: '16px'
+  },
+  reviewCard: {
+    backgroundColor: 'white',
+    padding: '20px',
+    borderRadius: '8px',
+    marginBottom: '20px',
+    boxShadow: '0 2px 4px rgba(18, 33, 117, 0.1)'
+  },
+  reviewHeader: {
+    display: 'flex',
+    justifyContent: 'space-between',
+    alignItems: 'flex-start',
+    marginBottom: '20px',
+    paddingBottom: '15px',
+    borderBottom: '2px solid #ecf0f1'
+  },
+  courseInfo: {
+    margin: 0,
+    color: '#7f8c8d',
+    fontSize: '14px'
+  },
+  avgRating: {
+    textAlign: 'center',
+    backgroundColor: '#3498db',
+    color: 'white',
+    padding: '10px 15px',
+    borderRadius: '8px'
+  },
+  ratingLabel: {
+    fontSize: '14px',
+    display: 'block'
+  },
+  ratingsGrid: {
+    display: 'grid',
+    gridTemplateColumns: 'repeat(2, 1fr)',
+    gap: '15px',
+    marginBottom: '15px'
+  },
+  ratingItem: {
+    backgroundColor: '#ecf0f1',
+    padding: '12px',
+    borderRadius: '4px',
+    display: 'flex',
+    justifyContent: 'space-between',
+    alignItems: 'center'
+  },
+  ratingLabelSmall: {
+    fontSize: '13px',
+    color: '#555',
+    fontWeight: 'bold'
+  },
+  ratingValue: {
+    fontSize: '18px',
+    fontWeight: 'bold',
+    color: '#2c3e50'
+  },
+  feedbackSection: {
+    marginTop: '15px',
+    padding: '15px',
+    backgroundColor: '#f9f9f9',
+    borderRadius: '4px',
+    borderLeft: '4px solid #3498db'
+  },
+    feedbackText: {
+    margin: '8px 0 0 0',
+    color: '#555',
+    lineHeight: '1.6'
+  },
+  reviewFooter: {
+    marginTop: '15px',
+    paddingTop: '10px',
+    borderTop: '1px solid #ecf0f1'
+  },
+  reviewDate: {
+    fontSize: '12px',
+    color: '#999'
+  }
+  //i tried to maintain one color scheme but i honestly couldnt be bothered.
+
+}
 
